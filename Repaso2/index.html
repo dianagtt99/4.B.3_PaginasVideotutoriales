@@ -55,11 +55,11 @@
             document.write("<h1>Nuevo HTML</h1>");
         }
         function cambiaIdioma(){
-            let miSelect= document.getElementById("idioma").value;
+            let miSelect= document.getElementById("idioma");
             let titulo= document.getElementById("titulo");
             if (miSelect.value=="en"){
                 titulo.innerHTML="New Title";
-            } else if (miSelect=="es"){
+            } else if (miSelect.value=="es"){
                 titulo.innerHTML="Título nuevo";
             }
         }
