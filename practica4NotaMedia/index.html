@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Nota media</title>
+</head>
+<body>
+    <button onclick="notaMedia()">Media</button>
+    <script>
+        function notaMedia(){
+            let numNotas= parseInt(prompt("dime el número de notas:"));
+            let suma=0;
+             let nota;
+            for (i=1; i<=numNotas; i++){
+               nota= parseInt(prompt("Dime la nota "));
+               suma= suma+nota;
+            }
+            let media=suma/numNotas;
+            alert("La media es: " + media);
+        }
+    </script>
+    
+</body>
+</html>

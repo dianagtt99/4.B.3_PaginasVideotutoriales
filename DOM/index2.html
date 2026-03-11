@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>DoM y javascript</title>
+    <style type="text/css">
+        #caja {
+            border: 3px solid blue;
+            padding: 20px;
+            width: 300px;
+        }
+    </style>
+    <script type="text/javascript">
+        function cambiarTitulo() {
+            var titulo = document.getElementById("titulo");
+            if(titulo.innerHTML == "Título inicial"){
+            titulo.innerHTML = "NuevoTítulo";
+        }else{
+                titulo.innerHTML = "Título inicial";
+            }
+            document.getElementById("caja").innerHTML = "lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec a diam lectus. Sed sit amet ipsum mauris. Maecenas congue ligula ac quam viverra nec consectetur ante hendrerit. Donec et mollis dolor. Praesent et diam eget libero egestas mattis sit amet vitae augue. Nam tincidunt congue enim, ut porta lorem lacinia consectetur. Donec ut libero sed arcu vehicula ultricies a non tortor. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean ut gravida lorem. Ut turpis felis, pulvinar a semper sed, adipiscing id dolor.";
+        }
+        function cambiaAnchoImagen(){
+            var imagen= document.getElementById("imagen");
+            imagen.width=imagen.width+100;
+        }
+        function cambiaSrc(){
+            document.getElementById("imagen").src="molinos_alcazar.jpg";
+        }
+        function cambiaCaja(){
+            var caja=document.getElementById("caja");
+            caja.style.width="500px";
+            caja.style.backgroundColor="lightgreen";
+            caja.style.fontSize='50px';
+            caja.style.color="red";
+        }
+
+    </script>
+</head>
+<body>
+    <h1 id="titulo">Título inicial</h1>
+    <div id="caja">Contenido caja</div>
+    <img id="imagen" src="Foto Alcázar.jpg" width="200" height="300" >
+    <button onclick="cambiarTitulo()">Cambiar título</button>
+    <button onclick="cambiaAnchoImagen()">Cambiar ancho imagen</button>
+    <button onclick="cambiaSrc()">Cambiar imagen</button>
+    <button onclick="cambiaCaja()">Cambiar caja</button>
+    
+</body>
+</html>

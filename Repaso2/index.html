@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Repaso JS2</title>
+    <style type="text/css">
+        img{
+            width: 200px; height: 200px; 
+        }
+        .importante{
+                color: blue; background-color: lightblue;}
+    </style>
+</head>
+<body>
+    <h1 id="titulo">Título</h1>
+    <h1 id="titulo2">Título</h1>
+    <p>Usuario: <input type="text" id="usuario" value="Juan"></p>
+    <img id="imagen" src="Foto Alcázar.jpg" alt="">
+    <button onclick="cambiaImagen()">Cambiar imagen</button>
+    <button onclick="cambiaValor()">Cambiar valor</button>
+    <button onclick="cambiaColor()">Cambiar color</button>
+    <button onclick="ocultaImagen()">Ocultar imagen</button>
+    <button onclick="aplicarClase()">Aplica Clase</button>
+    <button onclick="nuevoHTML()">Nuevo HTML</button>
+    <p>Idioma: <select id="idioma" onchange="cambiaIdioma()">
+        <option value="es">Español</option>
+        <option value="en">Inglés</option>
+    </select></p>
+    <script type="text/javascript">
+        function cambiaTitulo(){
+            let titulo= document.getElementById("titulo");
+            titulo.innerHTML="Título nuevo";
+        }
+        function cambiaImagen(){
+            document.getElementById("imagen").src="molinos_alcazar.jpg";
+        }
+        function cambiaValor(){
+            document.getElementById("usuario").value="admin";
+        }
+        function cambiaColor(){
+            let titulo= document.getElementById("titulo");
+            titulo.style.color="red";
+            titulo.style.backgroundColor="yellow";
+            titulo.style.fontSize="4em";
+            titulo.style.border="2px solid red";
+        }
+        function ocultaImagen(){
+            document.getElementById("imagen").style.display="none";
+        }
+        function aplicarClase(){
+            let titulo= document.getElementById("titulo2");
+            titulo.className="importante";
+        }
+        function nuevoHTML(){
+            document.write("<h1>Nuevo HTML</h1>");
+        }
+        function cambiaIdioma(){
+            let miSelect= document.getElementById("idioma").value;
+            let titulo= document.getElementById("titulo");
+            if (miSelect.value=="en"){
+                titulo.innerHTML="New Title";
+            } else if (miSelect=="es"){
+                titulo.innerHTML="Título nuevo";
+            }
+        }
+
+    </script>
+    
+</body>
+</html>

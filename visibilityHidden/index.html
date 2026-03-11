@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Provincia de Envío</title>
+    <style>
+       body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        .fila {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        select {
+            padding: 5px;
+            font-size: 14px;
+        }
+
+        #provincia {
+            visibility: hidden; 
+        }
+
+    </style>
+</head>
+<body>
+    <h2>Formulario de destino</h2>
+    <div class="fila">
+        <label for="pais">País:</label>
+        <select id="pais">
+            <option value="">Elija destino</option>
+            <option value="es">España</option>
+            <option value="fuera">Fuera de España</option>
+        </select>
+
+        <select id="provincia">
+            <option>Madrid</option>
+            <option>Barcelona</option>
+            <option>Valencia</option>
+            <option>Ciudad Real</option>
+            <option>Sevilla</option>
+        </select>
+    </div>
+
+    <script>
+        const pais = document.getElementById("pais");
+        const provincia = document.getElementById("provincia");
+
+        pais.addEventListener("change", function () {
+            if (pais.value === "es") {
+                provincia.style.visibility = "visible";
+            } else {
+                provincia.style.visibility = "hidden";
+            }
+        });
+    </script>
+
+    
+</body>
+</html>

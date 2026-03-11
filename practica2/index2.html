@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Suma de números</title>
+</head>
+<body>
+    <script type="text/javascript">
+        function parImpar(num){
+            if (num % 2 === 0) {
+                return "par";
+            } else {
+                return "impar";
+            }
+        }
+        function diceImpar(){
+        let numero= parseInt(prompt("Dime un número:"));
+       let resultado= parImpar(numero);
+       alert("El número " + numero + " es: " + resultado);
+        }
+        function sumaNumeros(){
+        
+        let num1= parseInt(prompt("Dime un número:"));
+        let num2= parseInt(prompt("Dime otro número:"));
+        let suma= num1+num2;
+        alert("La suma de: " + num1 + " y " + num2 + " es: " + suma);
+        }  
+
+    </script>
+    <button onclick="sumaNumeros()">Suma Números</button>
+    <button onclick="diceImpar()">Par o impar</button>
+</body>
+</html>
